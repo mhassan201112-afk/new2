@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EVOLANCE INSTITUTE OF IT — Rawalpindi, Pakistan</title>
+  <meta name="description" content="Evolance Institute of IT offers industry-aligned programs: Capstone Pro, Capstone Ignite for Women, and Capstone Juniors.">
+
+  <!-- Google Fonts: Syne (Bold Editorial Display) & Plus Jakarta Sans (Clean Minimal Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body class="loading">
+
+  <!-- Fullscreen Preloader Splash Animation -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <img src="./evolance-logo.jpg" alt="Evolance Institute of IT" class="preloader-logo-img" id="preloader-logo-img">
+      <div class="preloader-brand">
+        <span class="char">E</span>
+        <span class="char">V</span>
+        <span class="char">O</span>
+        <span class="char">L</span>
+        <span class="char">A</span>
+        <span class="char">N</span>
+        <span class="char">C</span>
+        <span class="char">E</span>
+      </div>
+      <div class="preloader-sub">INSTITUTE OF IT</div>
+      <div class="preloader-bar">
+        <div class="preloader-progress" id="preloader-progress"></div>
+      </div>
+      <span class="preloader-counter" id="preloader-counter">0%</span>
+    </div>
+  </div>
+
+  <!-- Site Wrapper -->
+  <div class="site-wrapper" id="site-wrapper">
+    
+    <!-- Top Navigation Bar -->
+    <header class="navbar" id="main-navbar">
+      <div class="container nav-container">
+        <a href="#home" class="logo nav-tab" data-tab="home" id="navbar-logo">
+          <img src="./evolance-logo.jpg" alt="Evolance Institute of IT" class="logo-emblem-img" id="navbar-logo-img">
+          <div class="logo-group">
+            <span class="logo-text">EVOLANCE</span>
+            <span class="logo-sub">INSTITUTE OF IT</span>
+          </div>
+        </a>
+
+        <!-- Mobile Menu Toggle Button (Visible on screens < 900px) -->
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Mobile Navigation Menu">
+          <i class="fa-solid fa-bars" id="menu-icon"></i>
+        </button>
+
+        <!-- Top Navigation Links (Desktop bar / Mobile dropdown drawer) -->
+        <nav class="nav-links" id="main-nav-links">
+          <button class="nav-tab active" data-tab="home">Home</button>
+          <button class="nav-tab" data-tab="ignite">Capstone Ignite</button>
+          <button class="nav-tab" data-tab="juniors">Capstone Juniors</button>
+          <button class="nav-tab" data-tab="master">Capstone Pro (11 Modules)</button>
+          <button class="nav-tab" data-tab="support"><i class="fa-solid fa-headset"></i> AI Support</button>
+          <div class="mobile-registration-wrapper">
+            <button class="nav-tab mobile-reg-btn" data-tab="registration"><span>Registration</span> <i class="fa-solid fa-arrow-up-right"></i></button>
+          </div>
+        </nav>
+
+        <div class="nav-action-group">
+          <div class="nav-socials">
+            <a href="https://www.linkedin.com/company/evolance-institute-of-it/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/evolanceedu/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61591508640387" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+          <div class="nav-action" id="main-nav-action">
+            <button class="nav-tab" data-tab="registration"><span>Registration</span> <i class="fa-solid fa-arrow-up-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN TABBED VIEWS -->
+    <main class="main-content">
+
+      <!-- Structured Slide Deck Outline for Screen Readers, Web Crawlers, and LLM Parsers -->
+      <nav class="sr-llm-outline" aria-label="Slide Deck Presentation Outline" data-llm-outline="true">
+        <header>
+          <h2>Evolance Institute of IT - Interactive Presentation & Program Outline</h2>
+          <p>This section provides a structured, machine-readable outline of the course paths and modules offered by Evolance Institute of IT.</p>
+        </header>
+
+        <section id="outline-slide-1" aria-labelledby="slide-title-1">
+          <article>
+            <h3 id="slide-title-1">Slide 1: Welcome & Mission</h3>
+            <p>Empowering lives through practical IT mastery in Rawalpindi, Pakistan. Founded by Abdul Rehman, co-founded by NoorAbbas.</p>
+            <ul>
+              <li>Core Focus: Practical execution over pure theory.</li>
+              <li>Target Audience: Aspiring developers, professional career switchers, and young students.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section id="outline-slide-2" aria-labelledby="slide-title-2">
+          <article>
+            <h3 id="slide-title-2">Slide 2: Capstone Ignite</h3>
+            <p>An intensive tech track specifically curated to bridge the tech gender gap and empower women in IT.</p>
+            <ul>
+              <li>Focus Areas: Modern frontend frameworks, web application architecture, and professional freelancing.</li>
+              <li>Duration & Methodology: Guided project execution under active mentorship.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section id="outline-slide-3" aria-labelledby="slide-title-3">
+          <article>
+            <h3 id="slide-title-3">Slide 3: Capstone Juniors</h3>
+            <p>A structured foundational learning path designed for young minds aged 11 to 15.</p>
+            <ul>
+              <li>Focus Areas: Logical programming structures, game design fundamentals, and computational thinking.</li>
+              <li>Aims: Introducing standard coding syntax and concepts early to nurture next-generation software builders.</li>
+            </ul>
+          </article>
+        </section>
+
+        <section id="outline-slide-4" aria-labelledby="slide-title-4">
+          <article>
+            <h3 id="slide-title-4">Slide 4: Capstone Pro</h3>
+            <p>Our flagship comprehensive curriculum featuring 11 full modules covering over 60 critical industry-ready skills.</p>
+            <ul>
+              <li>Key Modules: Web design, complete web development, database architectures, backend cloud servers, and production-ready APIs.</li>
+              <li>Objective: Transitioning students from novices to versatile, hireable full-stack software professionals.</li>
+            </ul>
+          </article>
+        </section>
+      </nav>
+
+      <!-- ===================================================================
+           TAB 1: HOME
+           =================================================================== -->
+      <section class="tab-view active" id="tab-home">
+        <!-- Hero Section -->
+        <div class="hero">
+          <!-- Ambient Hero Background with Student Visual -->
+          <div class="hero-bg-wrapper">
+            <img src="./hero-student-bg.png" alt="Evolance IT Student" class="hero-bg-img">
+            <div class="hero-bg-overlay"></div>
+          </div>
+
+          <div class="container hero-container">
+            <div class="hero-main-row">
+              <div class="hero-content">
+                <div class="hero-tag">
+                  <span>Founded by Abdul Rehman &bull; Co-Founded by NoorAbbas</span>
+                </div>
+
+                <h1 class="hero-heading">
+                  Step Out.<br>
+                  <span class="hero-accent-text">Skill Up.</span>
+                </h1>
+
+                <p class="hero-desc">
+                  We empower young minds—especially women—with practical IT skills, confidence, and the freedom to create their own success.
+                </p>
+
+                <div class="hero-actions">
+                  <button id="explore-courses-btn" class="hero-btn-explore">
+                    <span>Explore Courses</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom 4 Feature Cards Bar -->
+            <div class="hero-features-bar">
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="feature-text">
+                  <h4>Practical Learning</h4>
+                  <p>Learn by doing with real-world projects.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <div class="feature-text">
+                  <h4>Career Focused</h4>
+                  <p>Skills that open doors to real opportunities.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <div class="feature-text">
+                  <h4>Expert Mentorship</h4>
+                  <p>Guided by professionals who care about your growth.</p>
+                </div>
+              </div>
+
+              <div class="feature-item">
+                <div class="feature-icon">
+                  <i class="fa-solid fa-rocket"></i>
+                </div>
+                <div class="feature-text">
+                  <h4>Future Ready</h4>
+                  <p>Stay ahead with AI, Web, and in-demand skills.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- Courses Section -->
+        <div class="programs-section" id="courses-section">
+
+          <div class="container">
+            <!-- Section Header -->
+            <div class="courses-section-header">
+              <p class="courses-eyebrow">OUR COURSES</p>
+              <h2 class="courses-title">
+                Three Tracks. One Mission.<br>
+                <span class="courses-title-blue">Your Future in Tech.</span>
+              </h2>
+              <p class="courses-subtitle">
+                Capstone is our flagship course suite at Evolance Institute of IT, built for different learners at different stages of life. Whether you're enrolling your child, starting your own journey, or leveling up your career — there's a track designed specifically for you.
+              </p>
+              <p class="courses-subtitle courses-subtitle-spaced">
+                Every Capstone course is structured, activity-based, and taught with every student on a laptop from day one. No theory-heavy lectures, no passive learning. Just real skills, real practice, and a clear path to real results.
+              </p>
+              <p class="courses-subtitle courses-subtitle-highlight">This is where your tech journey begins.</p>
+            </div>
+
+            <!-- Program Cards Grid -->
+            <div class="programs-grid">
+
+              <!-- Card 1: Capstone Ignite -->
+              <div class="program-card program-card--ignite nav-tab" data-tab="ignite">
+                <div class="card-meta">
+                  <span class="card-badge">Women-First Initiative</span>
+                </div>
+                <div class="card-icon-wrap card-icon--ignite">
+                  <i class="fa-solid fa-user-graduate"></i>
+                </div>
+                <h3 class="program-title">Capstone <span class="program-title-accent program-title-accent--ignite">Ignite</span></h3>
+                <p class="program-subtitle program-subtitle--ignite">Empowering Women Through Technology</p>
+                <p class="program-desc">
+                  Designed for students, homemakers, and job seekers. Build digital confidence, master MS Office, Canva, AI tools, and launch freelancing services on Fiverr &amp; Upwork.
+                </p>
+                <div class="card-footer">
+                  <button class="course-btn course-btn--ignite">
+                    <span>View Full Ignite</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Card 2: Capstone Juniors -->
+              <div class="program-card program-card--juniors nav-tab" data-tab="juniors">
+                <div class="card-meta">
+                  <span class="card-badge">Ages 11–15 Track</span>
+                </div>
+                <div class="card-icon-wrap card-icon--juniors">
+                  <i class="fa-solid fa-laptop-code"></i>
+                </div>
+                <h3 class="program-title">Capstone <span class="program-title-accent program-title-accent--juniors">Juniors</span></h3>
+                <p class="program-subtitle program-subtitle--juniors">Next-Gen Tech &amp; Game Coding</p>
+                <p class="program-desc">
+                  Building problem-solving logic and digital literacy. From computer fundamentals to Scratch, visual game coding, Python, and AI prompt engineering.
+                </p>
+                <div class="card-footer">
+                  <button class="course-btn course-btn--juniors">
+                    <span>View Full Junior</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Card 3: Capstone Pro -->
+              <div class="program-card program-card--pro nav-tab" data-tab="master">
+                <div class="card-meta">
+                  <span class="card-badge">Ages 16–18 Track</span>
+                </div>
+                <div class="card-icon-wrap card-icon--pro">
+                  <i class="fa-solid fa-briefcase"></i>
+                </div>
+                <h3 class="program-title">Capstone <span class="program-title-accent program-title-accent--pro">Pro</span></h3>
+                <p class="program-subtitle program-subtitle--pro">Workplace &amp; Career Readiness</p>
+                <p class="program-desc">
+                  The ultimate career program covering hardware, OS, Google Workspace, Cybersecurity, Databases, AI, Python, C++, WordPress, Webflow, Canva, and Freelancing.
+                </p>
+                <div class="card-footer">
+                  <button class="course-btn course-btn--pro">
+                    <span>View Full Pro</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ===================================================================
+           TAB 2: CAPSTONE IGNITE
+           =================================================================== -->
+      <section class="tab-view" id="tab-ignite">
+        <div class="container page-container">
+          <div class="page-header">
+            <span class="page-badge">Women-First Tech Initiative</span>
+            <h1 class="page-title">Capstone Ignite</h1>
+            <p class="page-subtitle">Empowering Women Through Technology · Founded by Abdul Rehman · Co-Founded by NoorAbbas</p>
+            <p class="page-meta">4 Phases | 10+ Real Skills | 1 Recognized Certificate</p>
+          </div>
+
+          <div class="page-body-grid">
+            <div class="page-main-info">
+              <div class="info-block">
+                <h3>Why Capstone Ignite Exists</h3>
+                <p>
+                  Millions of women have smartphones and laptops, but lack a structured, safe, and supportive environment to build digital confidence or income. Capstone Ignite was built from scratch as a women-first IT program where every topic connects directly to independence and real-world income.
+                </p>
+              </div>
+
+              <div class="info-block">
+                <h3>Designed for Every Woman</h3>
+                <div class="audience-grid">
+                  <div class="audience-card">
+                    <h4>The Student (Age 16–25)</h4>
+                    <p>Wants IT skills to stand out in university or prepare for future employment.</p>
+                  </div>
+                  <div class="audience-card">
+                    <h4>The Homemaker</h4>
+                    <p>Wants to earn online from home without sacrificing household responsibilities.</p>
+                  </div>
+                  <div class="audience-card">
+                    <h4>The Job Seeker</h4>
+                    <p>Needs digital confidence (MS Office, Gmail, Canva) expected by modern employers.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4 Phases Breakdown -->
+              <div class="info-block">
+                <h3>4-Phase Curriculum Breakdown</h3>
+                <div class="phase-timeline">
+                  <div class="phase-item">
+                    <span class="phase-num">Phase 1</span>
+                    <div>
+                      <h4>Foundations</h4>
+                      <p>Computer hardware basics, Windows navigation, file management, typing accuracy, and sitting confidently at any PC.</p>
+                    </div>
+                  </div>
+                  <div class="phase-item">
+                    <span class="phase-num">Phase 2</span>
+                    <div>
+                      <h4>Productivity</h4>
+                      <p>MS Word document formatting, Excel spreadsheets, PowerPoint presentations, Google Workspace, and Canva graphic design.</p>
+                    </div>
+                  </div>
+                  <div class="phase-item">
+                    <span class="phase-num">Phase 3</span>
+                    <div>
+                      <h4>Digital Skills & AI</h4>
+                      <p>Safe browsing, online privacy, ChatGPT & Gemini AI prompt engineering, social media content creation.</p>
+                    </div>
+                  </div>
+                  <div class="phase-item">
+                    <span class="phase-num">Phase 4</span>
+                    <div>
+                      <h4>Earn & Grow</h4>
+                      <p>Setting up freelancing profiles on Fiverr & Upwork, pricing services, writing proposals, delivering client projects, and graduation.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="page-sidebar">
+              <div class="sidebar-card">
+                <h3>Program Highlights</h3>
+                <ul class="check-list">
+                  <li><i class="fa-solid fa-laptop text-accent"></i> Dedicated laptop for every student</li>
+                  <li><i class="fa-solid fa-shield text-accent"></i> Safe, supportive environment</li>
+                  <li><i class="fa-solid fa-users text-accent"></i> Small batch sizes (personal attention)</li>
+                  <li><i class="fa-solid fa-award text-accent"></i> Recognized Certificate & Portfolio</li>
+                </ul>
+                <button class="minimal-btn btn-full nav-tab" data-tab="registration">Register for Ignite <i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           TAB 3: CAPSTONE JUNIORS
+           =================================================================== -->
+      <section class="tab-view" id="tab-juniors">
+        <div class="container page-container">
+          <div class="page-header">
+            <span class="page-badge">Ages 11–15 Tech Track</span>
+            <h1 class="page-title">Capstone Juniors</h1>
+            <p class="page-subtitle">Next-Generation Technology & Coding Programme</p>
+            <p class="page-meta">4 Phases | 15+ Skills | 3 Projects</p>
+          </div>
+
+          <div class="page-body-grid">
+            <div class="page-main-info">
+              <div class="info-block">
+                <h3>Building Problem-Solving Logic for Life</h3>
+                <p>
+                  Technology isn't just about screen time — it's about building computational thinking, problem-solving skills, and AI literacy that give young minds a genuine head start in life.
+                </p>
+              </div>
+
+              <!-- 4 Phases Breakdown -->
+              <div class="info-block">
+                <h3>4-Phase Curriculum Breakdown</h3>
+                <div class="phase-timeline">
+                  <div class="phase-item">
+                    <span class="phase-num">Phase 1</span>
+                    <div>
+                      <h4>IT Foundations</h4>
+                      <p>Understanding computer parts, Windows settings, taskbar shortcuts, file/folder organization, and proper typing technique.</p>
+                    </div>
+                  </div>
+                  <div class="phase-item">
+                    <span class="phase-num">Phase 2</span>
+                    <div>
+                      <h4>Internet & Productivity</h4>
+                      <p>Safe online browsing, phishing awareness, MS Word document creation, PowerPoint & designing a take-home Canva poster.</p>
+                    </div>
+                  </div>
+                  <div class="phase-item">
+                    <span class="phase-num">Phase 3</span>
+                    <div>
+                      <h4>Coding & Logic</h4>
+                      <p>Computational thinking, Scratch drag-and-drop block coding, Python language intro, building and presenting a coded Scratch game.</p>
+                    </div>
+                  </div>
+                  <div class="phase-item">
+                    <span class="phase-num">Phase 4</span>
+                    <div>
+                      <h4>AI & Showcase</h4>
+                      <p>How AI works, writing clear AI prompts, building a final showcase project, and presenting to parents on Certificate Day.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="page-sidebar">
+              <div class="sidebar-card">
+                <h3>What Students Walk Away With</h3>
+                <ul class="check-list">
+                  <li><i class="fa-solid fa-check text-accent"></i> Real computer confidence</li>
+                  <li><i class="fa-solid fa-check text-accent"></i> A designed creative Canva project</li>
+                  <li><i class="fa-solid fa-check text-accent"></i> Their own coded Scratch game</li>
+                  <li><i class="fa-solid fa-check text-accent"></i> Python programming basics</li>
+                  <li><i class="fa-solid fa-check text-accent"></i> Certificate & Parent Presentation</li>
+                </ul>
+                <button class="minimal-btn btn-full nav-tab" data-tab="registration">Register Child <i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           TAB 4: CAPSTONE PRO
+           =================================================================== -->
+      <section class="tab-view" id="tab-master">
+        <div class="container page-container">
+          <div class="page-header">
+            <span class="page-badge gold">Complete 60+ Skills Track</span>
+            <h1 class="page-title">Capstone Pro</h1>
+            <p class="page-subtitle">A Complete Workplace & Career Breakdown for Students & Parents</p>
+            <p class="page-meta">11 Modules | 60+ Practical Skills | Real Workplace Tools</p>
+          </div>
+
+          <div class="page-body-grid">
+            <div class="page-main-info">
+              
+              <!-- 11 Modules Detailed Breakdown -->
+              <div class="info-block">
+                <h3>11 Modules Breakdown</h3>
+                <div class="module-cards-grid">
+                  
+                  <div class="module-card">
+                    <span class="mod-badge">Module 1 & 2</span>
+                    <h4>Computer Fundamentals & Operating Systems</h4>
+                    <p>Hardware parts (CPU, RAM, Storage), specs reading, Windows navigation, file compression, software safety, and keyboard shortcuts.</p>
+                  </div>
+
+                  <div class="module-card">
+                    <span class="mod-badge">Module 3 & 4</span>
+                    <h4>MS Office & Google Workspace</h4>
+                    <p>Formatting Word documents, Excel formulas/spreadsheets, PowerPoint slides, Gmail setup, Docs, Sheets, Drive collaboration, and professional email rules.</p>
+                  </div>
+
+                  <div class="module-card">
+                    <span class="mod-badge">Module 5 & 6</span>
+                    <h4>Internet, Networks & Cybersecurity</h4>
+                    <p>LAN/WAN/WiFi, DNS, virus & threat protection, 2FA/OTPs, anti-phishing defense, and data protection — a critical life skill.</p>
+                  </div>
+
+                  <div class="module-card">
+                    <span class="mod-badge">Module 7 & 8</span>
+                    <h4>Databases & AI Tools for Real Life</h4>
+                    <p>Flat vs relational databases, spreadsheet record keeping, prompt writing for ChatGPT & Gemini, homework research, and responsible AI use.</p>
+                  </div>
+
+                  <div class="module-card">
+                    <span class="mod-badge">Module 9 & 10</span>
+                    <h4>Programming & Web Development</h4>
+                    <p>HTML web structure, Scratch logic, Python fundamentals, C/C++ programming basics, building websites with WordPress & Webflow, SEO & live hosting.</p>
+                  </div>
+
+                  <div class="module-card">
+                    <span class="mod-badge">Module 11</span>
+                    <h4>Creative Design & Freelancing</h4>
+                    <p>Canva social graphics, posters, card design, setting up Fiverr & Upwork profiles, proposal writing, pricing services, and client communication.</p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="page-sidebar">
+              <div class="sidebar-card">
+                <h3>Capstone Pro Summary</h3>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">
+                  Produces well-rounded graduates capable of working in offices, coding software, managing websites, and earning online.
+                </p>
+                <button class="minimal-btn btn-full nav-tab" data-tab="registration">Register for Capstone Pro <i class="fa-solid fa-arrow-right"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           TAB 5: CUSTOMER SUPPORT & AI COUNSELOR
+           =================================================================== -->
+      <section class="tab-view" id="tab-support">
+        <div class="container page-container">
+          <div class="page-header text-center">
+            <span class="page-badge"><i class="fa-solid fa-robot"></i> 24/7 AI Admissions Counselor</span>
+            <h1 class="page-title">Customer Support & Guidance</h1>
+            <p class="page-subtitle">Instant answers regarding our IT courses, fee structure, batch schedules, and campus details powered by Gemini AI</p>
+          </div>
+
+          <div class="support-wrapper">
+            <!-- Main Interactive AI Chat Window -->
+            <div class="support-chat-container">
+              
+              <!-- Quick Suggestion Chips -->
+              <div class="quick-chips-row">
+                <span class="chip-label">Suggested Questions:</span>
+                <button class="chip-btn" data-query="What is the fee and duration of the Capstone Pro Program?">Capstone Pro Fee & Duration</button>
+                <button class="chip-btn" data-query="Who can join Capstone Ignite for Women?">Capstone Ignite Info</button>
+                <button class="chip-btn" data-query="What skills do kids learn in Capstone Juniors?">Capstone Juniors Skills</button>
+                <button class="chip-btn" data-query="Where is Evolance Institute located in Rawalpindi?">Campus Location & Contact</button>
+              </div>
+
+              <!-- Chat Message Scroll Window -->
+              <div class="chat-messages-area" id="chat-messages-area">
+                <!-- Welcome Bot Message -->
+                <div class="chat-message bot-message">
+                  <div class="message-avatar"><i class="fa-solid fa-robot"></i></div>
+                  <div class="message-content">
+                    <p>Hello! Welcome to <strong>Evolance Institute of IT</strong>. I am your 24/7 AI Admissions Counselor powered by Gemini.</p>
+                    <p>Ask me any question about our courses (Capstone Pro, Capstone Ignite, Capstone Juniors), fee details, batch timings, or campus location in Rawalpindi!</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Typing Indicator -->
+              <div class="chat-typing-indicator" id="chat-typing-indicator" style="display: none;">
+                <div class="typing-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="typing-label">Evolance AI is thinking...</span>
+              </div>
+
+              <!-- Chat Input Bar -->
+              <form id="support-chat-form" class="chat-input-bar">
+                <input 
+                  type="text" 
+                  id="chat-user-input" 
+                  placeholder="Type your question about Evolance IT programs..." 
+                  autocomplete="off"
+                  required
+                />
+                <button type="submit" class="minimal-btn" id="chat-send-btn">
+                  <span>Send</span>
+                  <i class="fa-solid fa-paper-plane"></i>
+                </button>
+              </form>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           TAB 6: REGISTRATION
+           =================================================================== -->
+      <section class="tab-view" id="tab-registration">
+        <div class="container page-container">
+          <div class="page-header">
+            <span class="page-badge">Online Seat Reservation</span>
+            <h1 class="page-title">Program Registration</h1>
+            <p class="page-subtitle">Reserve your seat at Evolance Institute of IT · Rawalpindi, Pakistan</p>
+          </div>
+
+          <div class="registration-wrapper">
+            <div class="admissions-form-box">
+              <form id="admissions-form" class="minimal-form">
+                <h3>Course Registration Form</h3>
+                
+                <div class="form-group">
+                  <label for="student-name">Full Name</label>
+                  <input type="text" id="student-name" placeholder="Your Name" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="student-email">Email Address</label>
+                  <input type="email" id="student-email" placeholder="student@example.com" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="student-phone">Phone / WhatsApp Number</label>
+                  <input type="tel" id="student-phone" placeholder="0339-9333066" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="student-program">Target Program</label>
+                  <select id="student-program" required>
+                    <option value="" disabled selected>Select Program...</option>
+                    <option value="Capstone Ignite (Women Track)">Capstone Ignite (Women Track)</option>
+                    <option value="Capstone Juniors (Ages 11-15)">Capstone Juniors (Ages 11-15)</option>
+                    <option value="Capstone Pro (60+ Skills)">Capstone Pro (60+ Skills)</option>
+                  </select>
+                </div>
+
+                <button type="submit" class="minimal-btn btn-full">Submit Registration <i class="fa-solid fa-arrow-right"></i></button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Unified Footer with Campus & Map Info -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-top">
+          <div class="footer-brand-wrap">
+            <img src="./evolance-logo.jpg" alt="Evolance Institute of IT" class="footer-emblem-img">
+            <div>
+              <h2 class="footer-title">EVOLANCE INSTITUTE OF IT</h2>
+              <p class="footer-subtext">Rawalpindi, Pakistan · Founded by Abdul Rehman · Co-Founded by NoorAbbas</p>
+            </div>
+          </div>
+          <button class="footer-email nav-tab" data-tab="registration">Course Registration <i class="fa-solid fa-arrow-up-right"></i></button>
+        </div>
+
+        <div class="location-box footer-location-box">
+          <div class="location-info-side">
+            <div class="contact-details">
+              <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <strong>Campus Address</strong>
+                  <p>Evolance Institute of IT, Rawalpindi, Pakistan</p>
+                  <a href="https://maps.google.com/?q=Evolance+Institute+of+IT,+Rawalpindi,+Pakistan" target="_blank" rel="noopener noreferrer" class="map-link">
+                    Get Directions on Google Maps <i class="fa-solid fa-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <i class="fa-solid fa-user"></i>
+                <div>
+                  <strong>Founder</strong>
+                  <p>Abdul Rehman</p>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <i class="fa-solid fa-user"></i>
+                <div>
+                  <strong>Co-Founder & Director</strong>
+                  <p>NoorAbbas</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Embedded Dark Google Map -->
+          <div class="location-map-side">
+            <div class="map-container">
+              <iframe 
+                title="Evolance Institute of IT Location Map"
+                src="https://maps.google.com/maps?q=Evolance%20Institute%20of%20IT%20Rawalpindi%20Pakistan&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                width="100%" 
+                height="380" 
+                style="border:0; filter: grayscale(80%) invert(92%) contrast(120%); border-radius: 16px;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 EVOLANCE INSTITUTE OF IT. ALL RIGHTS RESERVED.</span>
+          <a href="#" class="top-link" id="back-to-top">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- WhatsApp Sticky Contact Widget & Popup Modal -->
+  <div class="whatsapp-widget-container" id="whatsapp-widget">
+    <!-- Popup Card -->
+    <div class="whatsapp-modal" id="whatsapp-modal" style="display: none;">
+      <div class="whatsapp-modal-header">
+        <div class="whatsapp-brand">
+          <i class="fa-brands fa-whatsapp"></i>
+          <div>
+            <strong>Evolance WhatsApp</strong>
+            <p>Direct Admissions Support</p>
+          </div>
+        </div>
+        <button class="whatsapp-modal-close" id="whatsapp-modal-close" aria-label="Close">&times;</button>
+      </div>
+
+      <div class="whatsapp-modal-body">
+        <div class="qr-code-wrapper">
+          <img 
+            src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fwa.me%2F923399333066&color=25d366&bgcolor=0e0f12" 
+            alt="Scan QR Code to chat with Evolance on WhatsApp" 
+            class="whatsapp-qr-img"
+          />
+          <span class="qr-caption">Scan QR code to start chat</span>
+        </div>
+
+        <div class="whatsapp-manual-info">
+          <strong class="phone-number">0339-9333066</strong>
+        </div>
+
+        <a href="https://wa.me/923399333066" target="_blank" rel="noopener noreferrer" class="whatsapp-direct-btn">
+          <i class="fa-brands fa-whatsapp"></i> Open WhatsApp Directly
+        </a>
+      </div>
+    </div>
+
+    <!-- Sticky Trigger Button -->
+    <button class="whatsapp-trigger-btn" id="whatsapp-trigger-btn" aria-label="Contact on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+      <span>Chat on WhatsApp</span>
+    </button>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
